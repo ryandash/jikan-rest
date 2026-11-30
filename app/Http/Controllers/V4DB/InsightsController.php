@@ -24,7 +24,7 @@ class InsightsController extends Controller
             ], 403);
         }
 
-        $maxResultsPerPage = (int) env('MAX_RESULTS_PER_PAGE', 25);
+        $maxResultsPerPage = (int) env('MAX_RESULTS_PER_PAGE', 50);
 
         $page = $request->get('page') ?? 1;
         $limit = $request->get('limit') ?? $maxResultsPerPage;
@@ -72,7 +72,7 @@ class InsightsController extends Controller
             ], 403);
         }
 
-        $maxResultsPerPage = (int) env('MAX_RESULTS_PER_PAGE', 25);
+        $maxResultsPerPage = (int) env('MAX_RESULTS_PER_PAGE', 50);
 
         $page = $request->get('page') ?? 1;
         $limit = $request->get('limit') ?? $maxResultsPerPage;
