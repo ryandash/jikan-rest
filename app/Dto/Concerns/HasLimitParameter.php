@@ -20,6 +20,7 @@ trait HasLimitParameter
 {
     use PreparesData;
 
-    #[IntegerType, Min(1), MaxLimitWithFallback]
+    // Minimum allowed limit is 25, maximum handled by MaxLimitWithFallback.
+    #[IntegerType, Min(25), MaxLimitWithFallback]
     public int|Optional $limit;
 }

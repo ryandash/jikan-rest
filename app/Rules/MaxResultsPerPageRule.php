@@ -26,7 +26,8 @@ final class MaxResultsPerPageRule implements Rule
             $value = intval($value);
         }
 
-        if ($value > max_results_per_page()) {
+        // The maximum allowed limit is defined by the RESULTS_PER_PAGE_MAX env var (default 50).
+        if ($value > env('RESULTS_PER_PAGE_MAX', 50)) {
             return false;
         }
 
@@ -35,7 +36,7 @@ final class MaxResultsPerPageRule implements Rule
 
     public function message(): array|string
     {
-        $mrpp = max_results_per_page($this->fallbackLimit);
+        $mrpp = env('RESULTS_PER_PAGE_MAX', 50);
         return "Value {$this->value} is higher than the configured '$mrpp' max value.";
     }
 }

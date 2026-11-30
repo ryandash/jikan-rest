@@ -124,7 +124,7 @@ abstract class TestCase extends LaravelTestCase
         parent::setUp();
         $this->faker = FakerFactory::create();
         $this->faker->addProvider(new FakerEnumProvider($this->faker));
-        $this->maxResultsPerPage = env("MAX_RESULTS_PER_PAGE", 50);
+        $this->maxResultsPerPage = env("RESULTS_PER_PAGE_MAX", 50);
     }
 
     /**

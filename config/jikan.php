@@ -1,7 +1,8 @@
 <?php
 
 return [
-    'max_results_per_page' => env('MAX_RESULTS_PER_PAGE', 50),
+    // Default maximum results per page is 25, overridden by RESULTS_PER_PAGE_DEFAULT env var if set.
+    'max_results_per_page' => env('RESULTS_PER_PAGE_DEFAULT', 25),
     'micro_caching_enabled' => env('MICROCACHING', false),
     'default_cache_expire' => env('CACHE_DEFAULT_EXPIRE', 86400),
     'typesense_options' => [
