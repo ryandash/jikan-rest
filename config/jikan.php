@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'max_results_per_page' => env('MAX_RESULTS_PER_PAGE', 25),
+    'max_results_per_page' => env('MAX_RESULTS_PER_PAGE', 50),
     'micro_caching_enabled' => env('MICROCACHING', false),
     'default_cache_expire' => env('CACHE_DEFAULT_EXPIRE', 86400),
     'typesense_options' => [
